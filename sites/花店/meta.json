@@ -1,0 +1,64 @@
+{
+  "slug": "花店",
+  "kind": "portfolio",
+  "prompt": "花店商家站示例站",
+  "portfolio": {
+    "type": "综合",
+    "style": "极简",
+    "layout": "大图网格",
+    "color": "粉",
+    "brand": "#db2777",
+    "bg": "#fdf2f8",
+    "dark": "#500724",
+    "title": "花店",
+    "tagline": "花价按花材确认 · 请先咨询",
+    "heroAlign": "center",
+    "headingFont": "serif",
+    "workCard": "rounded",
+    "showAbout": true,
+    "showAwards": true,
+    "showContact": true,
+    "about": "鲜花按花材与数量确认价格，下单前请先咨询。",
+    "awards": [],
+    "designTemplate": "three-col",
+    "mission": "",
+    "values": [],
+    "keywords": [],
+    "news": [],
+    "orderForm": true,
+    "prices": []
+  },
+  "works": [
+    {
+      "id": "w1",
+      "title": "日常鲜花",
+      "kind": "image",
+      "src": "",
+      "url": "",
+      "caption": "价格咨询 · 按花材确认",
+      "category": "鲜花",
+      "featured": false
+    },
+    {
+      "id": "w2",
+      "title": "节日花礼",
+      "kind": "image",
+      "src": "",
+      "url": "",
+      "caption": "价格咨询 · 按花材确认",
+      "category": "花礼",
+      "featured": false
+    }
+  ],
+  "inserts": [],
+  "versions": [
+    {
+      "n": 1,
+      "file": "v1.html",
+      "note": "示例站：花店商家站 · 三列模板 · 不挂价，价格咨询 · 真实预订表单",
+      "time": "2026-12-06T06:54:40"
+    }
+  ],
+  "job": {},
+  "exampleKey": "花店"
+}

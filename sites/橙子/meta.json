@@ -1,0 +1,73 @@
+{
+  "slug": "橙子",
+  "kind": "portfolio",
+  "prompt": "橙子商家站示例站",
+  "portfolio": {
+    "type": "综合",
+    "style": "极简",
+    "layout": "大图网格",
+    "color": "橙",
+    "brand": "#ea580c",
+    "bg": "#fff7ed",
+    "dark": "#431407",
+    "title": "橙子",
+    "tagline": "新鲜橙子 · 产地直发 · 10斤59，20斤99",
+    "heroAlign": "center",
+    "headingFont": "serif",
+    "workCard": "rounded",
+    "showAbout": true,
+    "showAwards": true,
+    "showContact": true,
+    "about": "新鲜橙子，产地直发，坏果包赔。",
+    "awards": [],
+    "designTemplate": "lama",
+    "mission": "",
+    "values": [],
+    "keywords": [],
+    "news": [],
+    "orderForm": true,
+    "prices": [
+      [
+        "10斤装",
+        59
+      ],
+      [
+        "20斤装",
+        99
+      ]
+    ]
+  },
+  "works": [
+    {
+      "id": "w1",
+      "title": "10斤装",
+      "kind": "image",
+      "src": "",
+      "url": "",
+      "caption": "10斤装 · ¥59",
+      "category": "橙子",
+      "featured": false
+    },
+    {
+      "id": "w2",
+      "title": "20斤装",
+      "kind": "image",
+      "src": "",
+      "url": "",
+      "caption": "20斤装 · ¥99",
+      "category": "橙子",
+      "featured": false
+    }
+  ],
+  "inserts": [],
+  "versions": [
+    {
+      "n": 1,
+      "file": "v1.html",
+      "note": "示例站：橙子商家站 · Lama 模板 · 真实价格 10斤59 / 20斤99 · 真实下单表单",
+      "time": "2026-12-06T06:54:40"
+    }
+  ],
+  "job": {},
+  "exampleKey": "橙子"
+}
